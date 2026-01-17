@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Voting System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <img src="{{ url_for('static', filename='images/voting.png') }}" class="logo">
+
+    <h1>Online Voting System</h1>
+    <p>Your vote is your voice</p>
+
+    <a href="/vote" class="btn">Vote Now</a>
+    <a href="/admin" class="btn admin">Admin</a>
+</div>
+
+</body>
+</html>

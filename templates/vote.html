@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<body style="align-items: center; justify-content: center;">
+    <h2>Vote</h2>
+
+    <form method="POST">
+        <input type="text" name="voter_id" placeholder="Enter Voter ID" required>
+        <br><br>
+        {% for c in candidates %}
+        <input type="radio" name="candidate" value="{{ c }}" required> {{ c }} <br>
+        {% endfor %}
+        <br>
+        <button type="submit">Vote</button>
+    </form>
+
+    {% if msg %}
+    <p>{{ msg }}</p>
+    <img src="{{ url_for('static', filename='images/vote-success.png') }}"
+        class="logo" style="width: 100px; height: 100px;">
+    {% endif %}
+</body>
+
+</html>

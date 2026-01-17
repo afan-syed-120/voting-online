@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body align="center">
+<h2>Admin Results</h2>
+
+<form method="POST">
+    <input type="password" name="password" placeholder="Enter Admin Password" required>
+    <button type="submit">Show Results</button>
+</form>
+
+{% if msg %}
+<p>{{ msg }}</p>
+{% endif %}
+
+{% if results %}
+    <h3>Voting Results:</h3>
+    <ul>
+    {% for candidate, count in results.items() %}
+        <li>{{ candidate }} : {{ count }}</li>
+    {% endfor %}
+    </ul>
+{% endif %}
+</body>
+</html>
