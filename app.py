@@ -6,8 +6,7 @@ app = Flask(__name__)
 # MongoDB Atlas URI
 # MONGO_URI = "mongodb+srv://voting_user:RAGHIBUDDIN@cluster0.yysot19.mongodb.net/voting_db"
 
-#mongodb+srv://voting_user:iIHt63TX4xZx9PhV@cluster0.yysot19.mongodb.net/?appName=Cluster0
-MONGO_URI = "mongodb://localhost:27017/"
+MONGO_URI = "mongodb+srv://voting_user:iIHt63TX4xZx9PhV@cluster0.yysot19.mongodb.net/?appName=Cluster0"
 # MONGO_URI = "mongodb://localhost:27017/"
 client = MongoClient(MONGO_URI)
 db = client.online_voting
